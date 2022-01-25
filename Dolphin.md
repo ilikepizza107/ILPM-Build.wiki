@@ -21,7 +21,7 @@
  
  Download the zip and put the sd.raw you built with the CreateSD.bat script in the User/Wii folder.
 
-## How to make a custom dolphin updater
+### How to make a custom dolphin updater
  By default github will include an Updater.exe with your dolphin download. If you want to customize where the updater looks for updates follow these steps.
  
  First you need to make the update files. Run the "Delete files (Update).bat" included in the Dolphin folder to remove all files not needed for the update. Then put your sd.raw in the User/Wii folder and zip the files up.
