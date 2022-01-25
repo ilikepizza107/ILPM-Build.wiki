@@ -1,5 +1,3 @@
-## Dolphin 
-
 ### Creating/Updating your sd.raw
  To customize the size and where the sd.raw gets made navigate to "MakeSD/Config.ini", open it in a text editor and under SD_CARD_SIZE set the size then under "SD_CARD_PATH" set the path.
  
